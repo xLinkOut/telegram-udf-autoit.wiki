@@ -1,1 +1,25 @@
 Welcome to the telegram-udf-autoit wiki!
+
+
+* **_InitBot:** _Initialize bot (require BotID and BotTOKEN);_
+* **_Polling:** _Wait for incoming messages;_
+* **_GetUpdates:** _Get new messages from Telegram Server (Return a string);_
+* **_GetMe:** _Get information about the bot (Return a string);_
+* **_SendMsg:** _Send simple text message (support Markdown/HTML, Keyboard ecc...)(Return True);_
+* **_ForwardMsg:** _Forward a message from a chat to another(Return True);_
+* **_SendPhoto:** _Send a photo to a specific chat (Return file ID);_
+* **_SendVideo:** _Send a video to a specific chat (Return file ID);_
+* **_SendAudio:** _Send an audio to a specific chat (Return file ID);_
+* **_SendDocument:** _Send a document to a specific chat (Return file ID);_
+* **_SendVoice:** _Send a voice to a specific chat (Return file ID);_
+* **_SendSticker:** _Send a sticker to a specific chat (Return file ID);_
+* **_SendChatAction:** _Set the 'Chat Action' for 5 seconds (Typing, Sending photo...)(Return True);_
+* **_SendLocation:** _Send a location (Return True);_
+* **_SendContact:** _Send a contact with Phone and First Name (Return True);_
+* **_GetUserProfilePhotos:** _Get the user profile pictures (Return an Array with the FileID of each photo);_
+* **_GetChat:** _Get information about specific chat (Return a string with info);_
+* **_GetFileID:** _Get FileID of a the file uploaded(Return a string);_
+* **_GetFilePath:** _Get the path of a specific file, require file ID (Return a string);_
+* **_DownloadFile:** _Download a file from the server, require file path (Return True);_
+* **_JSONDecode:** _Decode incoming message (Return an array with some information like chat ID ecc);_
+* **HttpPost and HttpGet:** _Helpful function to perform Get and Post request;_
