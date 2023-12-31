@@ -8,7 +8,7 @@
 | forwardMessages                     | ❌        | ❌        |
 | copyMessage                         | ❌        | ❌        |
 | copyMessages                        | ❌        | ❌        |
-| sendPhoto                           | ✅        | ❌        |
+| sendPhoto                           | ✅        | ✅        |
 | sendAudio                           | ✅        | ❌        |
 | sendDocument                        | ✅        | ❌        |
 | sendVideo                           | ✅        | ❌        |
@@ -88,5 +88,5 @@
 | stopMessageLiveLocation             | ❌        | ❌        |
 | editMessageReplyMarkup              | ❌        | ❌        |
 | stopPoll                            | ❌        | ❌        |
-| deleteMessage                       | ❌        | ❌        |
+| deleteMessage                       | ✅        | ✅        |
 | deleteMessages                      | ❌        | ❌        |
