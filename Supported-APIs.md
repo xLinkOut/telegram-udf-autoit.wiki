@@ -17,8 +17,8 @@
 | sendVideoNote                       | ✅        | ❌        |
 | sendMediaGroup                      | ✅        | ❌        |
 | sendLocation                        | ✅        | ❌        |
-| sendVenue                           | ❌        | ❌        |
-| sendContact                         | ❌        | ❌        |
+| sendVenue                           | ✅        | ✅        |
+| sendContact                         | ✅        | ✅        |
 | sendPoll                            | ❌        | ❌        |
 | sendDice                            | ❌        | ❌        |
 | sendChatAction                      | ❌        | ❌        |
