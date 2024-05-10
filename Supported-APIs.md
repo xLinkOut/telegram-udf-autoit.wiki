@@ -21,7 +21,7 @@
 | sendContact                         | ✅        | ✅        |
 | sendPoll                            | ❌        | ❌        |
 | sendDice                            | ❌        | ❌        |
-| sendChatAction                      | ❌        | ❌        |
+| sendChatAction                      | ✅        | ✅        |
 | setMessageReaction                  | ❌        | ❌        |
 | getUserProfilePhotos                | ❌        | ❌        |
 | getFile                             | ❌        | ❌        |
